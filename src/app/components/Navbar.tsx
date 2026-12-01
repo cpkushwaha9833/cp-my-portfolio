@@ -18,7 +18,7 @@ const navItems = [
 ];
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1lO4gHB8nnTqqmcGTF5oD8s-EcsxCA_CK/view?usp=drivesdk";
+  "https://drive.google.com/file/d/1ZSeEoD2F44jf04Qnru_yFND8hquu0LhG/view?usp=drivesdk";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -70,11 +70,10 @@ const Navbar = () => {
         className="fixed inset-x-0 top-4 z-50 mx-auto w-[calc(100%-1.5rem)] max-w-5xl"
       >
         <div
-          className={`flex items-center justify-between rounded-full border px-3 py-2 backdrop-blur-xl transition-all duration-500 sm:px-4 ${
-            isScrolled
+          className={`flex items-center justify-between rounded-full border px-3 py-2 backdrop-blur-xl transition-all duration-500 sm:px-4 ${isScrolled
               ? "border-white/15 bg-[rgb(var(--bg2-rgb)/0.8)] shadow-[0_10px_40px_-10px_rgba(0,0,0,0.8)]"
               : "border-white/10 bg-white/[0.05]"
-          }`}
+            }`}
         >
           {/* Logo */}
           <a href="#home" className="group flex items-center gap-3 pl-1">
@@ -99,9 +98,8 @@ const Navbar = () => {
                   key={item.id}
                   href={`#${item.id}`}
                   onClick={() => setActive(item.id)}
-                  className={`relative rounded-full px-4 py-2 text-sm font-medium transition-colors ${
-                    isActive ? "text-white" : "text-slate-400 hover:text-white"
-                  }`}
+                  className={`relative rounded-full px-4 py-2 text-sm font-medium transition-colors ${isActive ? "text-white" : "text-slate-400 hover:text-white"
+                    }`}
                 >
                   {isActive && (
                     <motion.span
@@ -156,11 +154,10 @@ const Navbar = () => {
                   initial={{ opacity: 0, x: -16 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.04 }}
-                  className={`flex items-center justify-between rounded-2xl px-4 py-3 text-base font-semibold ${
-                    active === item.id
+                  className={`flex items-center justify-between rounded-2xl px-4 py-3 text-base font-semibold ${active === item.id
                       ? "bg-white/10 text-white"
                       : "text-slate-300 hover:bg-white/5"
-                  }`}
+                    }`}
                 >
                   {item.name}
                   <span className="text-slate-500">→</span>

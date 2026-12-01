@@ -12,7 +12,7 @@ import { ArrowDown } from "lucide-react";
 import { Chip, Github, Linkedin, gradientText, Magnetic } from "./ui";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1lO4gHB8nnTqqmcGTF5oD8s-EcsxCA_CK/view?usp=drivesdk";
+  "https://drive.google.com/file/d/1ZSeEoD2F44jf04Qnru_yFND8hquu0LhG/view?usp=drivesdk";
 
 const floatingTech = [
   { label: "Node.js", pos: "left-0 top-6", depth: 28, delay: 0 },
